@@ -1,5 +1,7 @@
 # dsh-wsl-jev
 
+> **DSH 0.3.0-rc.1:** verified against DeepSeek Harness `0.3.0-rc.1` (`engines.dsh: ^0.3.0-rc.1`).
+
 > **Languages:** [中文（首页）](./README.md) · **English** (this file)
 
 > **Install set:** optional companion to [dsh-wsl-kit](https://github.com/173787247/dsh-wsl-kit). Not in `KIT_SET=daily`.
@@ -22,8 +24,8 @@ flowchart LR
 | Field | Value |
 |-------|-------|
 | **Plugin** | `dsh-wsl-jev` **0.2.0** |
-| **Minimum dsh** | ≥ **0.1.2** |
-| **Latest verified** | See [dsh-wsl-kit Compatibility](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) (currently **`0.2.3-alpha.4`**) — single source of truth for the suite |
+| **Minimum dsh** | ≥ **0.3.0-rc.1** |
+| **Latest verified** | See [dsh-wsl-kit Compatibility](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) (currently **`0.3.0-rc.1`**) — single source of truth for the suite |
 | **Kit set** | optional (not in `install.sh`) |
 | **API** | `OPENROUTER_API_KEY` (preferred) or `TYPESAFE_API_KEY` |
 
