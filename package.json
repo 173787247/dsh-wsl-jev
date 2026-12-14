@@ -15,7 +15,7 @@
   "main": "index.js",
   "engines": {
     "node": ">=18",
-    "dsh": "^0.3.0-rc.1"
+    "dsh": "^0.3.0-rc.2"
   },
   "scripts": {
     "test": "node --test test/*.test.js"
@@ -25,7 +25,8 @@
     "lib",
     "cordis.patch.yml",
     "README.md",
-    "README.en.md", "README.zh.md",
+    "README.en.md",
+    "README.zh.md",
     "LICENSE",
     "CHANGELOG.md",
     "examples",
